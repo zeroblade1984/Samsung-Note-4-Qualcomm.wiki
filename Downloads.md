@@ -7,7 +7,7 @@ All Images/Packages are flashable via **TWRP**.
 ## 03-25-2016
 * initial release
 
-Grab builds here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Galbi/)<br>
+Grab builds here: [:package:](https://www.androidfilehost.com/?w=files&flid=52810)<br>
 
 
 
