@@ -7,6 +7,7 @@ All Images/Packages are flashable via **TWRP**.
 ## 04-02-2016
 * Added KCAL controls(Use savoca's app)
 * Toolchain update
+* Added Verizon support
 
 Grab builds here: [:package:](https://www.androidfilehost.com/?w=files&flid=52810)<br>
 
