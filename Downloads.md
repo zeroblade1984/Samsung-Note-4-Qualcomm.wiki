@@ -4,7 +4,7 @@ Section for Downloads and Changelog
 All Images/Packages are flashable via **TWRP**.
 
 ***
-## 04-02-2016
+## 04-15-2016
 * Added KCAL controls(Use savoca's app)
 * Toolchain update
 * Added Verizon support
