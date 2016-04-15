@@ -5,6 +5,12 @@ All Images/Packages are flashable via **TWRP**.
 
 ***
 ## 04-02-2016
+* Added KCAL controls(Use savoca's app)
+* Toolchain update
+
+Grab builds here: [:package:](https://www.androidfilehost.com/?w=files&flid=52810)<br>
+
+## 04-02-2016
 * Added TA-Mod controls
 * Device Config update
 
