@@ -4,7 +4,7 @@ Section for Downloads and Changelog
 All Images/Packages are flashable via **TWRP**.
 
 ***
-## 04-15-2016
+## 07-27-2016
 * Update base to MM OSRC drop
 * Toolchain update
 
