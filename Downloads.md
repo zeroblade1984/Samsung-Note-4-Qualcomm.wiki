@@ -8,7 +8,8 @@ All Images/Packages are flashable via **TWRP**.
 * Update base to MM OSRC drop
 * Toolchain update
 
-Grab builds here: [:package:](https://www.androidfilehost.com/?w=files&flid=52810)<br>
+Grab **LP** builds here: [:package:](https://www.androidfilehost.com/?w=files&flid=52810)<br>
+Grab **MM** builds here: [:package:](https://www.androidfilehost.com/?w=files&flid=52810)<br>
 
 ## 04-15-2016
 * Added KCAL controls(Use savoca's app)
