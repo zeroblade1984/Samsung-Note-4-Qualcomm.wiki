@@ -4,7 +4,7 @@ Before proceeding please take some time reading the [disclaimer](https://github.
 ### Installation Compatibility
 Kernel releases found here will be compatible to the following device/s:
 
-1. Samsung Galaxy Note 4 (N910F/G/V)
+1. Samsung Galaxy Note 4 (N910F/G/V/T/P/Wx)
 
 I am not responsible for bricks or any damage to your unit if you flashed my kernel for other device/s other than the listed above.
 
